@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>نموذج الحجز والتوصيل </title>
+    <style>
+        /* ===========================
+   Google Font
+=========================== */
+@import url('https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700&display=swap');
+
+/* ===========================
+   Reset
+=========================== */
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:"Cairo",sans-serif;
+}
+
+/* ===========================
+   Body
+=========================== */
+
+body{
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:linear-gradient(135deg,#ff7e5f,#feb47b);
+    padding:40px;
+}
+
+/* ===========================
+   Form Container
+=========================== */
+
+fieldset{
+    width:100%;
+    max-width:650px;
+    border:none;
+    border-radius:25px;
+    padding:40px;
+    background:rgba(255,255,255,.18);
+    backdrop-filter:blur(18px);
+    box-shadow:0 15px 40px rgba(0,0,0,.25);
+}
+
+/* ===========================
+   Title
+=========================== */
+
+h1{
+    text-align:center;
+    color:#fff;
+    margin-bottom:35px;
+    font-size:38px;
+    font-weight:700;
+    letter-spacing:1px;
+}
+
+/* ===========================
+   Labels
+=========================== */
+
+label{
+    display:block;
+    color:#fff;
+    font-size:17px;
+    font-weight:600;
+    margin-bottom:8px;
+}
+
+/* ===========================
+   Inputs
+=========================== */
+
+input,
+textarea{
+    width:100%;
+    padding:15px;
+    border:none;
+    border-radius:12px;
+    outline:none;
+    font-size:16px;
+    background:rgba(255,255,255,.92);
+    transition:.3s;
+    margin-bottom:20px;
+}
+
+textarea{
+    resize:none;
+    height:130px;
+}
+
+input:focus,
+textarea:focus{
+    background:#fff;
+    box-shadow:0 0 0 4px rgba(255,255,255,.35);
+    transform:translateY(-2px);
+}
+
+/* ===========================
+   Placeholder
+=========================== */
+
+::placeholder{
+    color:#777;
+}
+
+/* ===========================
+   Date & Time Icon
+=========================== */
+
+input[type="date"],
+input[type="time"]{
+    cursor:pointer;
+}
+
+/* ===========================
+   Button
+=========================== */
+
+input[type="submit"]{
+    background:linear-gradient(135deg,#ff512f,#dd2476);
+    color:white;
+    font-size:18px;
+    font-weight:bold;
+    cursor:pointer;
+    border:none;
+    transition:.35s;
+    margin-top:10px;
+}
+
+input[type="submit"]:hover{
+    transform:translateY(-4px);
+    box-shadow:0 12px 25px rgba(0,0,0,.3);
+}
+
+input[type="submit"]:active{
+    transform:scale(.97);
+}
+
+/* ===========================
+   Responsive
+=========================== */
+
+@media(max-width:768px){
+
+fieldset{
+    padding:25px;
+}
+
+h1{
+    font-size:30px;
+}
+
+label{
+    font-size:15px;
+}
+
+input,
+textarea{
+    padding:13px;
+}
+
+}
+
+@media(max-width:480px){
+
+body{
+    padding:20px;
+}
+
+fieldset{
+    border-radius:18px;
+    padding:20px;
+}
+
+h1{
+    font-size:26px;
+}
+
+}
+    </style>
+</head>
+<body>
+    <fieldset>
+        <h1>احجز طاولتك</h1>
+        <form>
+            <label for="qw">الاسم الكامل</label><br>
+            <input type="text" required placeholder="ادخل الاسم" id="qw"><br><br>
+            <label for="pw">رقم الجوال </label><br>
+            <input type="number" required placeholder="" id="pw"><br><br>
+            <label for="iw">تاريخ الحجز </label><br>
+            <input type="date" required placeholder="" id="iw"><br><br>
+            <label for="q">وقت الحجز </label><br>
+            <input type="time" required placeholder="" id="q"><br><br>
+            <label for="w">عدد الاشخاص  </label><br>
+            <input type="number" required placeholder="" id="w"><br><br>
+            <label >ملاحظات(اختياري)</label><br>
+            <textarea rows="10" cols="20" placeholder="اكتب ملاحظاتك هنا "></textarea><br>
+            <input type="submit" value="ارسال الحجز">
+        </form>
+    </fieldset>
+</body>
+</html>

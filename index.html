@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>log in</title>
+    <style>
+        /*=========================================
+            GOOGLE FONT
+=========================================*/
+
+@import url('https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700&display=swap');
+
+/*=========================================
+                RESET
+=========================================*/
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:"Cairo",sans-serif;
+}
+
+/*=========================================
+                BODY
+=========================================*/
+
+body{
+
+    min-height:100vh;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    background:linear-gradient(135deg,#ff6b35,#ffb347);
+
+    padding:20px;
+
+}
+
+/*=========================================
+            LOGIN FORM
+=========================================*/
+
+form{
+
+    width:420px;
+
+    background:white;
+
+    padding:45px;
+
+    border-radius:20px;
+
+    box-shadow:0 20px 40px rgba(0,0,0,.25);
+
+    animation:show .8s;
+
+}
+
+/*=========================================
+            TITLE
+=========================================*/
+
+form::before{
+
+    content:"تسجيل الدخول";
+
+    display:block;
+
+    text-align:center;
+
+    font-size:34px;
+
+    font-weight:bold;
+
+    color:#ff5722;
+
+    margin-bottom:35px;
+
+}
+
+/*=========================================
+            LABEL
+=========================================*/
+
+label{
+
+    display:block;
+
+    margin-bottom:8px;
+
+    font-size:18px;
+
+    color:#333;
+
+    font-weight:bold;
+
+}
+
+/*=========================================
+            INPUT
+=========================================*/
+
+input[type="email"],
+input[type="password"]{
+
+    width:100%;
+
+    padding:15px;
+
+    border:2px solid #ddd;
+
+    border-radius:12px;
+
+    outline:none;
+
+    font-size:16px;
+
+    transition:.4s;
+
+}
+
+input[type="email"]:focus,
+input[type="password"]:focus{
+
+    border-color:#ff5722;
+
+    box-shadow:0 0 12px rgba(255,87,34,.25);
+
+}
+
+/*=========================================
+            BUTTON
+=========================================*/
+
+input[type="submit"]{
+
+    width:100%;
+
+    padding:15px;
+
+    background:linear-gradient(135deg,#ff5722,#ff9800);
+
+    color:white;
+
+    border:none;
+
+    border-radius:12px;
+
+    font-size:18px;
+
+    font-weight:bold;
+
+    cursor:pointer;
+
+    transition:.4s;
+
+}
+
+input[type="submit"]:hover{
+
+    transform:translateY(-4px);
+
+    box-shadow:0 12px 25px rgba(255,87,34,.35);
+
+}
+
+/*=========================================
+            PLACEHOLDER
+=========================================*/
+
+::placeholder{
+
+    color:#999;
+
+}
+
+/*=========================================
+            ANIMATION
+=========================================*/
+
+@keyframes show{
+
+    from{
+
+        opacity:0;
+
+        transform:translateY(40px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:translateY(0);
+
+    }
+
+}
+
+/*=========================================
+            RESPONSIVE
+=========================================*/
+
+@media(max-width:500px){
+
+    form{
+
+        width:100%;
+
+        padding:30px;
+
+    }
+
+}
+    </style>
+</head>
+<body>
+    <form action="amr.html" method="get">
+        <label for="user">ادخل الايميل</label><br>
+        <input type="email" required placeholder="enter the email" id="user"><br><br>
+        <label for="pass">ادخل كلمة المرور</label><br>
+        <input type="password" required placeholder="enter the password" id="pass"><br><br>
+        <input type="submit" value="تسجيل الدخول"><br><br>
+      
+    </form>
+</body>
+</html>
